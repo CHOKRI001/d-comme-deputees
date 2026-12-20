@@ -1,0 +1,28 @@
+ancien_nom,nouveau_nom,groupe,type
+candidat,candidat_num,identité,texte
+nom,candidat_nom,identité,texte
+prénom,candidat_prenom,identité,texte
+scrutin,scrutin,identité,texte
+circonscription,circonscription_lbl,identité,texte
+département,departement_lbl,identité,texte
+code département,departement_code,identité,texte
+monnaie,devise,identité,texte
+dépenses totales déclarées,declare_dep_total,dépenses déclarées,montant (nombre décimal)
+recettes totales déclarées,declare_recettes_total,recettes déclarées,montant (nombre décimal)
+dons déclarés,declare_recettes_dons,recettes déclarées,montant (nombre décimal)
+apport déclaré,declare_recettes_apport_parti,recettes déclarées,montant (nombre décimal)
+concours déclarés,declare_recettes_concours_nature,recettes déclarées,montant (nombre décimal)
+autres déclarés,declare_recettes_autres,recettes déclarées,montant (nombre décimal)
+apport personnel déclaré,declare_recettes_apport_personnel,recettes déclarées,montant (nombre décimal)
+solde déclaré,declare_solde,solde déclaré,montant (nombre décimal)
+depenses totales retenues,retenu_dep_total,dépenses retenues,montant (nombre décimal)
+recettes totales retenues,retenu_recettes_total,recettes retenues,montant (nombre décimal)
+dons retenus,retenu_recettes_dons,recettes retenues,montant (nombre décimal)
+apport retenu,retenu_recettes_apport_parti,recettes retenues,montant (nombre décimal)
+concours retenus,retenu_recettes_concours_nature,recettes retenues,montant (nombre décimal)
+autres retenus,retenu_recettes_autres,recettes retenues,montant (nombre décimal)
+apport personnel retenu,retenu_recettes_apport_personnel,recettes retenues,montant (nombre décimal)
+solde retenu,retenu_solde,solde retenu,montant (nombre décimal)
+dévolution,devolution,divers,montant (nombre décimal)
+RFE,remboursement_rfe,divers,montant (nombre décimal)
+décision,decision_cnccfp,divers,texte
